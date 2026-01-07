@@ -1,0 +1,189 @@
+.profile-info-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Page Header */
+.page-header {
+  margin-bottom: 1rem;
+}
+
+.page-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Info Grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Info Card */
+.info-card {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s;
+}
+
+.info-card:hover {
+  border-color: #1a1a1a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Info Section Title */
+.info-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.info-section-title svg {
+  color: #1a1a1a;
+}
+
+.info-section-title h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+/* Info Group */
+.info-group {
+  margin-bottom: 1.25rem;
+}
+
+.info-group:last-child {
+  margin-bottom: 0;
+}
+
+.info-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.info-group p {
+  font-size: 1.05rem;
+  color: #1a1a1a;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Info with Icon */
+.info-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-with-icon svg {
+  color: #666;
+  flex-shrink: 0;
+}
+
+.info-with-icon p {
+  margin: 0;
+}
+
+/* ID Badge */
+.id-badge {
+  display: inline-block;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px;
+}
+
+/* Account Meta */
+.account-meta {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #1a1a1a;
+}
+
+.account-meta p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.account-meta svg {
+  color: #1a1a1a;
+}
+
+.account-meta strong {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* Loading State */
+.loader {
+  text-align: center;
+  padding: 3rem 2rem;
+  font-size: 1.25rem;
+  color: #666;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .page-header h2 {
+    font-size: 1.75rem;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .info-card {
+    padding: 1.25rem;
+  }
+
+  .info-section-title h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .info-card {
+    padding: 1rem;
+  }
+
+  .id-badge {
+    font-size: 1rem !important;
+    padding: 0.4rem 0.8rem;
+  }
+}
